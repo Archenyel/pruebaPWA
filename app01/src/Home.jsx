@@ -1,7 +1,6 @@
-
-import React, { useEffect, useState } from 'react';
-import Cliente from './Cliente.jsx';
-import Camara from './Camara.jsx';
+import React, { useEffect, useState } from "react";
+import Cliente from "./Cliente.jsx";
+import Camara from "./Camara.jsx";
 
 // Componente Home que recibe las películas iniciales como props
 // y las muestra en una cuadrícula
@@ -21,9 +20,8 @@ export default function Home({ peliculas: iniciales = [] }) {
           </div>
         ))}
       </div>
-
-  <Camara />
-  <Cliente /> {/* CSR: recomendaciones */}
+      <Cliente /> {/* CSR: recomendaciones */}
+      <Camara />
     </div>
   );
 }

@@ -48,6 +48,7 @@ async function start() {
       template = template
         .replace('<div id="root"></div>', `<div id="root">${html}</div>\n<script>window.__PELIS__ = ${JSON.stringify(cartelera)};</script>`);
       res.status(200).set({ 'Content-Type': 'text/html' }).end(template);
+      // En caso de error se usa el manejador de errores de Vite
     } catch (e) {
       vite.ssrFixStacktrace(e);
       console.error(e);

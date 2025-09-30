@@ -1,0 +1,20 @@
+{
+  "name": "Test PWA en react",
+  "short_name": "PWA",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#1976d2",
+  "icons": [
+    {
+      "src": "/192.jpg",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/512.jpg",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}

@@ -1,0 +1,99 @@
+body {
+  font-family: 'Segoe UI', Arial, sans-serif;
+  padding: 0;
+  margin: 0;
+  background: linear-gradient(120deg, #e0eafc 0%, #cfdef3 100%);
+  min-height: 100vh;
+}
+
+.container-main {
+  max-width: 1100px;
+  margin: 40px auto 0 auto;
+  background: #fff;
+  border-radius: 18px;
+  box-shadow: 0 8px 32px rgba(60,60,120,0.12);
+  padding: 32px 24px 40px 24px;
+}
+
+h1 {
+  text-align: center;
+  color: #1976d2;
+  margin-bottom: 32px;
+  font-size: 2.5rem;
+  letter-spacing: 1px;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 28px;
+  margin-bottom: 40px;
+}
+
+.card {
+  background: linear-gradient(120deg, #f8fafc 60%, #e3eafc 100%);
+  border-radius: 14px;
+  padding: 18px 12px 16px 12px;
+  text-align: center;
+  box-shadow: 0 2px 12px rgba(25, 118, 210, 0.08);
+  transition: transform 0.18s, box-shadow 0.18s;
+  border: 1px solid #e3eafc;
+}
+.card:hover {
+  transform: translateY(-6px) scale(1.03);
+  box-shadow: 0 8px 24px rgba(25, 118, 210, 0.16);
+}
+.card img {
+  width: 100%;
+  border-radius: 10px;
+  margin-bottom: 12px;
+  box-shadow: 0 2px 8px rgba(25, 118, 210, 0.07);
+}
+.card h3 {
+  margin: 0 0 6px 0;
+  color: #222;
+  font-size: 1.18rem;
+}
+.card p {
+  margin: 0;
+  color: #666;
+  font-size: 1rem;
+}
+
+/* Recomendadas (CSR) */
+.recomendadas {
+  margin: 40px auto 0 auto;
+  max-width: 600px;
+  background: #f5faff;
+  border-radius: 12px;
+  box-shadow: 0 2px 10px rgba(25, 118, 210, 0.07);
+  padding: 24px 20px 20px 20px;
+}
+.recomendadas h2 {
+  color: #1976d2;
+  margin-bottom: 18px;
+  text-align: center;
+}
+.recomendadas ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+.recomendadas li {
+  background: #e3eafc;
+  margin-bottom: 10px;
+  padding: 10px 16px;
+  border-radius: 8px;
+  color: #222;
+  font-size: 1.08rem;
+  box-shadow: 0 1px 4px rgba(25, 118, 210, 0.04);
+  transition: background 0.15s;
+}
+.recomendadas li:hover {
+  background: #d0e2ff;
+}
+.recomendadas p {
+  text-align: center;
+  color: #888;
+  font-size: 1.08rem;
+}
